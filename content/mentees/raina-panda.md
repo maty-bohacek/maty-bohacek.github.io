@@ -6,4 +6,4 @@ status: "past"
 order: 1
 ---
 
-Interpretability of vision models [[louvre-sae]] and creative use cases of AI.
+Interpretability of vision models [[aesthetic-defaults]][[louvre-sae]] and creative use cases of AI.
