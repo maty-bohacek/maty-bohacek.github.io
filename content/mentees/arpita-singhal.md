@@ -6,4 +6,4 @@ status: "past"
 order: 3
 ---
 
-AI detection across modalities [[neologism-detection]] and style in generative image models [[louvre-sae]].
+AI detection across modalities [[neologism-detection]] and style in generative image models [[aesthetic-defaults]][[louvre-sae]].
