@@ -58,6 +58,10 @@ export default function ResearchPageClient({ publicationsByYear, interestOptions
       }
       byYear[pub.year].push(pub);
     });
+    // Newest first within each year; undated papers go last, in CSV order.
+    Object.values(byYear).forEach((pubs) =>
+      pubs.sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''))
+    );
     return byYear;
   }, [filteredPublications]);
 
