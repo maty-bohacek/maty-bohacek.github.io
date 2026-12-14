@@ -19,6 +19,7 @@ export function getPublications(): Publication[] {
       authors: row.authors || '',
       venue: row.venue || '',
       year: parseInt(row.year || '0', 10),
+      date: row.date || undefined,
       abstract: row.abstract || undefined,
       thumbnail: row.thumbnail || undefined,
       links: {
