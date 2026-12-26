@@ -8,7 +8,7 @@ interests:
   - "mediation-communication-integrity"
   - "alignment-governance"
 coverImage: "/images/blog/year-of-inquiry-2027.jpg"
-coverCaption: "With dear friends near Carmel."
+coverCaption: "With my dear friends Alice and Crystal near Carmel."
 ---
 
 As the new year approaches, I want to take stock of questions and problems that I hope we can tackle.
