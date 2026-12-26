@@ -1,6 +1,6 @@
 ---
 title: "A Year of Inquiry Ahead (2027 Edition)"
-excerpt: "As the new year approaches, I want to take stock of questions and problems that I hope we can tackle."
+excerpt: "As the new year approaches, I want to reflect on this moment in AI research and take stock of questions and problems that I hope we can tackle in 2027."
 date: "2026-12-26T12:00:00"
 category: "Research"
 tags: []
@@ -11,7 +11,7 @@ coverImage: "/images/blog/year-of-inquiry-2027.jpg"
 coverCaption: "With my dear friends Alice and Crystal near Carmel."
 ---
 
-As the new year approaches, I want to take stock of questions and problems that I hope we can tackle.
+As the new year approaches, I want to reflect on this moment in AI research and take stock of questions and problems that I hope we can tackle in 2027.
 
 Being fortunate to travel outside of Silicon Valley regularly, I can see clearly that fear and uncertainty around AI have fully spread beyond its borders and entered the mainstream.[^1] Simultaneously, a renewed sense of curiosity and excitement has begun to emerge,[^2] which inspires me tremendously. We can now dare to solve problems that would’ve been foolish to even posit in front of a serious scientific audience a couple of years ago.[^3]
 
