@@ -2,7 +2,7 @@
 title: "Building a Researcher Website with Swiss Design Principles"
 excerpt: "A technical walkthrough of how I built this website using Next.js, Tailwind CSS, and Swiss design principles. Includes code examples and design decisions."
 date: "2025-10-01"
-category: "Miscellaneous"
+category: "Misc"
 tags: ["web development", "design", "Next.js", "tutorial"]
 coverImage: "/images/blog/swiss-design.jpg"
 ---

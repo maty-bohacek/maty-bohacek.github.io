@@ -12,7 +12,7 @@ const categoryColors: Record<string, string> = {
   'AI & Democracy': 'bg-swiss-blue/10 text-swiss-blue',
   Books: 'bg-swiss-teal/10 text-swiss-teal',
   Movies: 'bg-swiss-pink/10 text-swiss-pink',
-  Miscellaneous: 'bg-swiss-orange/10 text-swiss-orange',
+  Misc: 'bg-swiss-orange/10 text-swiss-orange',
 };
 
 export default function BlogCard({ post, featured = false }: BlogCardProps) {
@@ -40,7 +40,7 @@ export default function BlogCard({ post, featured = false }: BlogCardProps) {
             </div>
           )}
           <div className="flex items-center gap-3 mb-3">
-            <span className={`text-xs font-semibold font-ui px-2 py-1 ${categoryColors[category] || categoryColors.Miscellaneous}`}>
+            <span className={`text-xs font-semibold font-ui px-2 py-1 ${categoryColors[category] || categoryColors.Misc}`}>
               {category}
             </span>
             <time dateTime={date} className="text-sm text-neutral-500">
@@ -74,7 +74,7 @@ export default function BlogCard({ post, featured = false }: BlogCardProps) {
         )}
         <div className="p-5">
           <div className="flex items-center gap-2 mb-3">
-            <span className={`text-xs font-semibold font-ui px-2 py-0.5 ${categoryColors[category] || categoryColors.Miscellaneous}`}>
+            <span className={`text-xs font-semibold font-ui px-2 py-0.5 ${categoryColors[category] || categoryColors.Misc}`}>
               {category}
             </span>
             <time dateTime={date} className="text-xs font-ui text-neutral-400">
