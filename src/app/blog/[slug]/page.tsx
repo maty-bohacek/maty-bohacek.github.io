@@ -47,6 +47,14 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   };
 }
 
+function formatDate(date: string): string {
+  return new Date(date).toLocaleDateString('en-US', {
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+  });
+}
+
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { slug } = await params;
   const post = getBlogPostBySlug(slug);
@@ -54,12 +62,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   if (!post) {
     notFound();
   }
-
-  const formattedDate = new Date(post.date).toLocaleDateString('en-US', {
-    month: 'long',
-    day: 'numeric',
-    year: 'numeric',
-  });
 
   return (
     <article className="min-h-screen">
@@ -71,7 +73,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             Back to Blog
           </Link>
           <span>{post.category}</span>
-          <time dateTime={post.date}>{formattedDate}</time>
+          <time dateTime={post.date}>{formatDate(post.date)}</time>
         </div>
 
         <h1 className="text-2xl font-bold text-neutral-900 leading-snug">
@@ -118,6 +120,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       {/* Content */}
       <div className="site-container py-8">
         <BlogContent content={post.content} />
+        <p className="mt-12 text-sm font-ui text-neutral-500">
+          First Published: <time className="whitespace-nowrap" dateTime={post.date}>{formatDate(post.date)}</time>
+          {post.edited.map((date, i) => (
+            <span key={date}>
+              {i === 0 ? '; Edited: ' : '; '}
+              <time className="whitespace-nowrap" dateTime={date}>{formatDate(date)}</time>
+            </span>
+          ))}
+        </p>
       </div>
     </article>
   );
