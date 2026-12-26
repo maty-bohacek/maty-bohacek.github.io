@@ -6,8 +6,8 @@ interface BlogContentProps {
   content: string;
 }
 
-// Collapse sorted numbers into ranges: 1,2,3,5 becomes "1–3,5"
-function formatNumberRanges(sorted: number[]): string {
+// Collapse sorted numbers into ranges: 1,2,3,5 becomes "1-3,5"
+function formatNumberRanges(sorted: number[], render: (n: number) => string): string {
   const ranges: [number, number][] = [];
   for (const n of sorted) {
     const last = ranges[ranges.length - 1];
@@ -17,7 +17,7 @@ function formatNumberRanges(sorted: number[]): string {
       ranges.push([n, n]);
     }
   }
-  return ranges.map(([start, end]) => (start === end ? `${start}` : `${start}–${end}`)).join(',');
+  return ranges.map(([start, end]) => (start === end ? render(start) : `${render(start)}-${render(end)}`)).join(',');
 }
 
 function parseFootnotesAndCitations(markdown: string): {
@@ -46,35 +46,51 @@ function parseFootnotesAndCitations(markdown: string): {
     .replace(/^\[\^(\d+)\]:\s*.+$/gm, '')
     .replace(/^\[@([^\]]+)\]:\s*.+$/gm, '');
 
+  // Number citations [@key] in reading order, where a footnote's citations
+  // come at the point the footnote is referenced
+  const citationNumbers = new Map<string, number>();
+  const citationUrls = new Map<number, string>();
+  const readingOrder = cleanedMarkdown.replace(
+    /\[\^(\d+)\]/g,
+    (_, id: string) => footnotes.find((fn) => fn.id === id)?.text ?? ''
+  );
+  for (const [, key] of Array.from(readingOrder.matchAll(/\[@([^\]]+)\]/g))) {
+    if (citationNumbers.has(key)) continue;
+    const number = citationNumbers.size + 1;
+    citationNumbers.set(key, number);
+    const url = citations.find(({ id }) => id === key)?.text.match(/\]\((https?:[^)\s]+)\)/);
+    if (url) citationUrls.set(number, url[1]);
+  }
+
+  const linkNumber = (n: number) => {
+    const url = citationUrls.get(n);
+    return url ? `<a href="${url}">${n}</a>` : String(n);
+  };
+
+  // Adjacent citations share one bracket, like [1-2] or [5,7]
+  const renderCitations = (text: string) =>
+    text.replace(/\[@[^\]]+\](?:[ \t]*\[@[^\]]+\])*/g, (group) => {
+      const numbers = Array.from(group.matchAll(/\[@([^\]]+)\]/g), ([, key]) => citationNumbers.get(key)!);
+      const sorted = Array.from(new Set(numbers)).sort((a, b) => a - b);
+      return `<span class="citation-ref" data-citation="${sorted.join(',')}">[${formatNumberRanges(sorted, linkNumber)}]</span>`;
+    });
+
   // Replace footnote references [^1] with numbered superscript spans
-  cleanedMarkdown = cleanedMarkdown.replace(
+  cleanedMarkdown = renderCitations(cleanedMarkdown).replace(
     /\[\^(\d+)\]/g,
     '<sup class="footnote-ref" data-footnote="$1">$1</sup>'
   );
 
-  // Number citations [@key] in order of first appearance. Adjacent ones share
-  // one bracket, like [1–2] or [5,7]
-  const citationNumbers = new Map<string, string>();
-  cleanedMarkdown = cleanedMarkdown.replace(
-    /\[@[^\]]+\](?:[ \t]*\[@[^\]]+\])*/g,
-    (group) => {
-      const numbers = Array.from(group.matchAll(/\[@([^\]]+)\]/g), ([, key]) => {
-        if (!citationNumbers.has(key)) {
-          citationNumbers.set(key, String(citationNumbers.size + 1));
-        }
-        return Number(citationNumbers.get(key));
-      });
-      const sorted = Array.from(new Set(numbers)).sort((a, b) => a - b);
-      return `<span class="citation-ref" data-citation="${sorted.join(',')}">[${formatNumberRanges(sorted)}]</span>`;
-    }
-  );
-
   const numberedCitations = citations
     .filter(({ id }) => citationNumbers.has(id))
-    .map(({ id, text }) => ({ id: citationNumbers.get(id)!, text }))
+    .map(({ id, text }) => ({ id: String(citationNumbers.get(id)), text }))
     .sort((a, b) => Number(a.id) - Number(b.id));
 
-  return { cleanedMarkdown, footnotes, citations: numberedCitations };
+  return {
+    cleanedMarkdown,
+    footnotes: footnotes.map(({ id, text }) => ({ id, text: renderCitations(text) })),
+    citations: numberedCitations,
+  };
 }
 
 async function markdownToHtml(markdown: string): Promise<string> {

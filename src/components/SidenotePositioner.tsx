@@ -63,46 +63,29 @@ export default function SidenotePositioner({
         });
       }
 
-      // Position citations (right side)
-      const citationRefs = contentEl.querySelectorAll('.citation-ref');
-      const citationsColumn = container.querySelector('.blog-citations');
+      // Position citations (right side), in number order. References can sit in
+      // the main text or in a footnote, and one can cite several, e.g. "1,2"
+      const citationRefs = Array.from(container.querySelectorAll('.citation-ref'));
+      const citationNotes = container.querySelectorAll<HTMLElement>('.blog-citations .sidenote');
+      let previousCitationBottom = -Infinity;
 
-      if (citationsColumn) {
-        const citationNotes = citationsColumn.querySelectorAll('.sidenote');
-        let previousBottom = -Infinity;
+      citationNotes.forEach((sidenote) => {
+        const ref = citationRefs.find((el) =>
+          (el.getAttribute('data-citation') || '').split(',').includes(sidenote.dataset.for || '')
+        );
+        if (!ref) return;
 
-        citationRefs.forEach((ref) => {
-          const refRect = ref.getBoundingClientRect();
-          // One reference can cite several notes, e.g. data-citation="1,2"
-          const citationIds = (ref.getAttribute('data-citation') || '').split(',');
+        // Center the note on its reference, but keep it below the one before it
+        const sidenoteHeight = sidenote.offsetHeight;
+        const refTop = ref.getBoundingClientRect().top - containerRect.top;
+        const targetTop = Math.max(refTop - sidenoteHeight / 4, previousCitationBottom + 8);
+        previousCitationBottom = targetTop + sidenoteHeight;
 
-          citationIds.forEach((citationId) => {
-            // Find the matching sidenote by data-for attribute
-            const sidenote = Array.from(citationNotes).find(
-              (note) => note.getAttribute('data-for') === citationId
-            ) as HTMLElement;
-
-            if (sidenote && !sidenote.dataset.positioned) {
-              // Calculate position relative to container
-              let targetTop = refRect.top - containerRect.top;
-
-              // Adjust for sidenote height to center it with the reference
-              const sidenoteHeight = sidenote.offsetHeight;
-              targetTop -= sidenoteHeight / 4;
-
-              // Keep each note below the one before it
-              targetTop = Math.max(targetTop, previousBottom + 8);
-              previousBottom = targetTop + sidenoteHeight;
-
-              sidenote.style.position = 'absolute';
-              sidenote.style.top = `${targetTop}px`;
-              sidenote.style.left = '0';
-              sidenote.style.width = '100%';
-              sidenote.dataset.positioned = 'true';
-            }
-          });
-        });
-      }
+        sidenote.style.position = 'absolute';
+        sidenote.style.top = `${targetTop}px`;
+        sidenote.style.left = '0';
+        sidenote.style.width = '100%';
+      });
     };
 
     // Position on load and after fonts are ready
@@ -123,6 +106,9 @@ export default function SidenotePositioner({
 
   return (
     <div ref={containerRef} className="blog-article-container">
+      {/* Main content comes first so copied text and screen readers get the notes after it */}
+      {children}
+
       {/* Left margin: Footnotes */}
       <aside className="blog-sidenotes blog-footnotes">
         {footnotes.map((fn) => (
@@ -132,9 +118,6 @@ export default function SidenotePositioner({
           </div>
         ))}
       </aside>
-
-      {/* Main content */}
-      {children}
 
       {/* Right margin: Citations */}
       <aside className="blog-sidenotes blog-citations">
