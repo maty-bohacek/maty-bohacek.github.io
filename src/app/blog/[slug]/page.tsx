@@ -119,41 +119,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       <div className="site-container py-8">
         <BlogContent content={post.content} />
       </div>
-
-      {/* Footer Navigation */}
-      <div className="site-container border-t border-neutral-200 py-8">
-        <div className="flex justify-between items-center text-sm">
-          <Link
-            href="/blog"
-            className="inline-flex items-center gap-1 text-neutral-500 hover:text-neutral-900 transition-colors"
-          >
-            <ChevronLeftIcon />
-            Back to Blog
-          </Link>
-
-          <div className="flex items-center gap-4 text-neutral-400">
-            <span className="text-xs">Share:</span>
-            <a
-              href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(post.title)}&url=${encodeURIComponent(`https://matybohacek.com/blog/${slug}`)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-neutral-900 transition-colors text-xs font-ui"
-              aria-label="Share on Twitter"
-            >
-              Twitter
-            </a>
-            <a
-              href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(`https://matybohacek.com/blog/${slug}`)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-neutral-900 transition-colors text-xs font-ui"
-              aria-label="Share on LinkedIn"
-            >
-              LinkedIn
-            </a>
-          </div>
-        </div>
-      </div>
     </article>
   );
 }

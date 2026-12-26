@@ -1,6 +1,6 @@
 ---
 title: "A Few Things I Believe In"
-excerpt: "For folks who don't know me, a quick lay-down of a few core beliefs that shape how I choose and approach problems in AI."
+excerpt: "Here are a few of my beliefs that shape how I choose and approach research problems."
 date: "2026-05-05T12:00:00"
 category: "Miscellaneous"
 tags: []
@@ -14,7 +14,7 @@ coverCaption: "From when I moved to San Francisco."
 
 Here are a few of my beliefs that shape how I choose and approach research problems.
 
-I am generally skeptical to the sense of exceptionalism that many folks in AI—especially those in Silicon Valley—hold. That is not to say that AI isn't necessarily unique and unprecedented in some qualities, but rather that this is only true of some aspects, and in others, history offers good parallels that can serve as models this moment.
+I am generally skeptical of the sense of exceptionalism that many folks in AI—especially those in Silicon Valley—hold. That is not to say that AI isn't unique and unprecedented in some qualities, but rather that this is only true of some aspects, and in others, history offers good parallels that can serve as models for this moment.
 
 I consider myself an optimist. I believe that technology, and AI in particular, can be immensely positive in bridging dispositions and backgrounds in organizing and building a better tomorrow. But that can only happen when developed and deployed carefully; and for the same amount of potential good, there's an equivalent, if not greater, potential of harm that can be caused. That is why I'd rather move slower and avoid breaking things.
 
@@ -26,15 +26,15 @@ Many insist that contemporary AI systems are inherently black boxes. While they 
 
 ## AI should respect and compensate IP.
 
-While copyright law and its enforcement, similar to our democratic systems, needs a revamp to meet the moment, the fundamentals still hold. Holders of IP should be able to decide whether and under what conditions their work is used. We've been here before with streaming and the music industry.
+While copyright law and its enforcement, similar to our democratic systems, need a revamp to meet the moment, the fundamentals still hold. Holders of IP should be able to decide whether and under what conditions their work is used. We've been here before with streaming and the music industry.
 
-## AI-powered attacks, whether cyber, cognitive, or else, can and will be mitigated.
+## AI-powered attacks, whether cyber, cognitive, or otherwise, can and will be mitigated.
 
-When first introduced, spam and phishing, just like AI slop today, felt like they would upend online communication and shopping forever. And then, we developed spam filters and additional security protocols, and suddenly they become an annoying, yet contained part of our internet experience. We've solved problems like this before.
+When first introduced, spam and phishing, just like AI slop today, felt like they would upend online communication and shopping forever. And then, we developed spam filters and additional security protocols, and suddenly they became an annoying, yet contained part of our internet experience. We've solved problems like this before.
 
 ## AI should be regulated and governed using our democratic systems, just like any other technology.
 
-The sheer power imbalance and pervasiveness of AI demands that proper governance be put in place even before it might seem appropriate. Our democratic systems of governance, of course, need to be significantly updated to reflect the pace and reach of AI. While difficult, this is essential if we're being honest about integrating AI prosperously into a free society.
+The sheer power imbalance and pervasiveness of AI demand that proper governance be put in place even before it might seem appropriate. Our democratic systems of governance, of course, need to be significantly updated to reflect the pace and reach of AI. While difficult, this is essential if we're being honest about integrating AI prosperously into a free society.
 
 ## AI is as good as its stewards.
 
