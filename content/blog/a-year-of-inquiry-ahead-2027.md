@@ -17,11 +17,11 @@ In that spirit, I will be updating my scientific method, to better meet the mome
 
 Unlike the academic *we*, as we were taught it, that is reserved for the list of authors of the piece it is associated with, I hope we can dare to expand this *we*. In part because much of science going forward will be about access to data, compute, and infrastructure, which will require a bigger collective lift. But also because much of forthcoming scientific discovery will be powered by AI, where the lines of authorship and contribution blur fast.
 
-Just because I get lucky enough for [[my]] AI to discover something first, does that mean I should get more credit than someone else, also perusing the space with their AI, maximizing our collective chances of reaching the goal sooner? Or the people who trained the AI and built the product? And what about the vast collection of human knowledge on top of which all of this AI sits?
+Just because I get lucky enough for my AI to discover something first, does that mean I should get more credit than someone else, also perusing the space with their AI, maximizing our collective chances of reaching the goal sooner? Or the people who trained the AI and built the product? And what about the vast collection of human knowledge on top of which all of this AI sits?
 
 As scientists, we have undoubtedly a lot to resolve over the coming years. Perhaps we will establish and announce collaborations on various topics sooner than we might today, in the hopes of people joining the pool. Perhaps we will (and we certainly should) revise the publishing and incentive models. And there’s much more on the list.
 
-One can look at all these things we have yet to do and feel a sense of ???. It might just be the optimist in me, but I feel excited because we have an opportunity to fundamentally redefine how science is conducted. And that doesn’t happen every day.
+One can look at all these things we have yet to do and feel a sense of overwhelm. It might just be the optimist in me, but I feel excited because we have an opportunity to fundamentally redefine how science is conducted. And that doesn’t happen every day.
 
 This is a living document; I plan to update the below points as new work—mine or anyone else’s—comes out.
 
