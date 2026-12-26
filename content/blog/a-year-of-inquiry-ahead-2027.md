@@ -21,9 +21,9 @@ We are traditionally taught to reserve the academic *we* for the list of authors
 
 Just because I get lucky enough for my AI to discover something first, does that mean I should get more credit than someone else, also exploring the space with their AI, maximizing our collective chances of reaching the goal sooner? And what about the people who trained the AI or built the product around it—not to mention the vast collection of human knowledge on top of which all of this AI sits?
 
-As scientists, we undoubtedly have a lot to resolve over the coming years. Perhaps we will establish and announce collaborations on various topics sooner than we might today, in the hopes of people joining the pool.[^5] Perhaps we will (and we certainly should) revise the publishing and incentive models.[^6] And there’s much more on the list.
+As scientists, we undoubtedly have a lot to resolve over the coming years. Perhaps we will start announcing that we work on such-and-such problems sooner than we might today, in the hopes of people joining the pool and bringing along their expertise, resources, and AI agents.[^5] We certainly should revise the publishing and incentive models.[^6] And that’s just barely scratching the surface.
 
-One can look at all these things we have yet to do and feel overwhelmed. It might just be the optimist in me, but I feel excited because we have an opportunity to fundamentally redefine how science is conducted. And that doesn’t happen every day.
+One can look at the above list and feel overwhelmed. It might just be the optimist in me, but I feel excited because we have an opportunity to fundamentally redefine how science is conducted. And that doesn’t happen every day.
 
 This is a living document; I plan to update the below points as new work—mine or anyone else’s—comes out.
 
