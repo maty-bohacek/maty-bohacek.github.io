@@ -64,7 +64,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   return (
     <article className="min-h-screen">
       {/* Header */}
-      <header className="site-container pt-12 pb-8">
+      <header className="site-container pt-12 pb-5">
         <div className="flex flex-wrap items-center gap-x-8 gap-y-2 mb-6 text-sm font-ui text-neutral-500">
           <Link href="/blog" className="inline-flex items-center gap-1 hover:text-neutral-900 transition-colors">
             <ChevronLeftIcon />
@@ -74,7 +74,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <time dateTime={post.date}>{formattedDate}</time>
         </div>
 
-        <h1 className="text-2xl font-bold text-neutral-900 mb-4 leading-snug">
+        <h1 className="text-2xl font-bold text-neutral-900 leading-snug">
           {post.title}
         </h1>
 
