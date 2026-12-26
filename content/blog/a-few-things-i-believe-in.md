@@ -22,7 +22,7 @@ I consider myself an optimist. I believe that technology, and AI in particular, 
 
 The role of computer scientists and certainly technologists is undergoing a drastic change in its responsibilities and powers. As people have sobered up from the era of "working in tech to make the world a better place,"[^2] I think we, as technologists, ought to do a better job of being transparent about our values and goals.
 
-Below are some more specific beliefs pertaining to AI.
+Hence this blog post. To be very specific about the end goals that I have, which all stem from the above beliefs, below are a few important ones (in no particular order). These inform where I spend my time.
 
 ## AI systems can and should be understood.
 
