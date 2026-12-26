@@ -11,7 +11,7 @@ interests:
   - "alignment-governance"
   - "evaluation-narratives"
 coverImage: "/images/blog/san-francisco.jpg"
-coverCaption: "From when I moved to San Francisco."
+coverCaption: "Dolores Park in San Francisco."
 ---
 
 Here are a few of my beliefs that shape how I choose and approach research problems.
