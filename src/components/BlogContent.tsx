@@ -54,12 +54,26 @@ async function markdownToHtml(markdown: string): Promise<string> {
   return result.toString();
 }
 
+// Notes are single paragraphs shown inline, so drop the wrapping <p>
+async function renderNotes(notes: { id: string; text: string }[]) {
+  return Promise.all(
+    notes.map(async ({ id, text }) => ({
+      id,
+      html: (await markdownToHtml(text)).trim().replace(/^<p>([\s\S]*)<\/p>$/, '$1'),
+    }))
+  );
+}
+
 export default async function BlogContent({ content }: BlogContentProps) {
   const { cleanedMarkdown, footnotes, citations } = parseFootnotesAndCitations(content);
-  const htmlContent = await markdownToHtml(cleanedMarkdown);
+  const [htmlContent, footnoteNotes, citationNotes] = await Promise.all([
+    markdownToHtml(cleanedMarkdown),
+    renderNotes(footnotes),
+    renderNotes(citations),
+  ]);
 
   return (
-    <SidenotePositioner footnotes={footnotes} citations={citations}>
+    <SidenotePositioner footnotes={footnoteNotes} citations={citationNotes}>
       {/* Main content */}
       <div
         className="blog-content"

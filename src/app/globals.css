@@ -688,6 +688,15 @@ code {
   color: var(--color-neutral-600);
 }
 
+.sidenote-text a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.sidenote-text a:hover {
+  color: var(--color-neutral-900);
+}
+
 /* Footnote and citation references in text */
 .footnote-ref {
   font-size: 0.75em;

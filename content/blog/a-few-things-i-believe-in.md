@@ -32,7 +32,7 @@ While copyright law and its enforcement, similar to our democratic systems, need
 
 ## AI-powered attacks, whether cyber, cognitive, or otherwise, can and will be mitigated.
 
-When first introduced, spam and phishing, just like AI slop today, felt like they would upend online communication and shopping forever. And then, we developed spam filters and additional security protocols, and suddenly they became an annoying, yet contained part of our internet experience. We've solved problems like this before.
+When first introduced, spam and phishing, just like AI slop today, felt like they would upend online communication and shopping forever.[^1] And then, we developed spam filters and additional security protocols, and suddenly they became an annoying, yet contained part of our internet experience. We've solved problems like this before.
 
 ## AI should be regulated and governed using our democratic systems, just like any other technology.
 
@@ -40,8 +40,9 @@ The sheer power imbalance and pervasiveness of AI demand that proper governance 
 
 ## AI is as good as its stewards.
 
-This is connected to the previous point but deserves its own section. When it comes to AI, it feels like we're being sold either a story of utopia or dystopia. While both are theoretically plausible, I think the truth is much more in the middle.[^1] It will take a critical mass of people who genuinely mean well to deliver on the big prosocial promises of AI.
+This is connected to the previous point but deserves its own section. When it comes to AI, it feels like we're being sold either a story of utopia or dystopia. While both are theoretically plausible, I think the truth is much more in the middle.[^2] It will take a critical mass of people who genuinely mean well to deliver on the big prosocial promises of AI.
 
 As a lifelong optimist, I do believe we can and will do good on all of these. I wouldn't be working on AI research if I didn't.
 
-[^1]: Credit for getting me thinking about this goes to Rob Reich—his great class and many follow-up conversations in his office.
+[^1]: See [Spam Wars](https://www.technologyreview.com/2003/07/01/101857/spam-wars/) (MIT Technology Review, 2003) or [Phishing sinks confidence in e-commerce](https://www.computerworld.com/article/1697905/phishing-sinks-confidence-in-e-commerce.html) (Computerworld, 2005) to get a feel for the mood when spam first came around.
+[^2]: Credit for getting me thinking about this goes to Rob Reich—his great class and many follow-up conversations in his office.
