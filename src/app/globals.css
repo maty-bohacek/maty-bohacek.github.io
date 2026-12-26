@@ -723,6 +723,15 @@ code {
   text-decoration: underline;
 }
 
+.blog-content .citation-ref a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.blog-content .citation-ref a:hover {
+  text-decoration: underline;
+}
+
 /* Responsive: Stack on smaller screens */
 @media (max-width: 1280px) {
   .sidenote {

@@ -123,6 +123,9 @@ export default function SidenotePositioner({
 
   return (
     <div ref={containerRef} className="blog-article-container">
+      {/* Main content comes first so copied text and screen readers get the notes after it */}
+      {children}
+
       {/* Left margin: Footnotes */}
       <aside className="blog-sidenotes blog-footnotes">
         {footnotes.map((fn) => (
@@ -132,9 +135,6 @@ export default function SidenotePositioner({
           </div>
         ))}
       </aside>
-
-      {/* Main content */}
-      {children}
 
       {/* Right margin: Citations */}
       <aside className="blog-sidenotes blog-citations">

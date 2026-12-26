@@ -7,7 +7,7 @@ interface BlogContentProps {
 }
 
 // Collapse sorted numbers into ranges: 1,2,3,5 becomes "1–3,5"
-function formatNumberRanges(sorted: number[]): string {
+function formatNumberRanges(sorted: number[], render: (n: number) => string): string {
   const ranges: [number, number][] = [];
   for (const n of sorted) {
     const last = ranges[ranges.length - 1];
@@ -17,7 +17,7 @@ function formatNumberRanges(sorted: number[]): string {
       ranges.push([n, n]);
     }
   }
-  return ranges.map(([start, end]) => (start === end ? `${start}` : `${start}–${end}`)).join(',');
+  return ranges.map(([start, end]) => (start === end ? render(start) : `${render(start)}–${render(end)}`)).join(',');
 }
 
 function parseFootnotesAndCitations(markdown: string): {
@@ -55,17 +55,25 @@ function parseFootnotesAndCitations(markdown: string): {
   // Number citations [@key] in order of first appearance. Adjacent ones share
   // one bracket, like [1–2] or [5,7]
   const citationNumbers = new Map<string, string>();
+  const citationUrls = new Map<string, string>();
+  const linkNumber = (n: number) => {
+    const url = citationUrls.get(String(n));
+    return url ? `<a href="${url}">${n}</a>` : String(n);
+  };
   cleanedMarkdown = cleanedMarkdown.replace(
     /\[@[^\]]+\](?:[ \t]*\[@[^\]]+\])*/g,
     (group) => {
       const numbers = Array.from(group.matchAll(/\[@([^\]]+)\]/g), ([, key]) => {
         if (!citationNumbers.has(key)) {
-          citationNumbers.set(key, String(citationNumbers.size + 1));
+          const number = String(citationNumbers.size + 1);
+          citationNumbers.set(key, number);
+          const url = citations.find(({ id }) => id === key)?.text.match(/\]\((https?:[^)\s]+)\)/);
+          if (url) citationUrls.set(number, url[1]);
         }
         return Number(citationNumbers.get(key));
       });
       const sorted = Array.from(new Set(numbers)).sort((a, b) => a - b);
-      return `<span class="citation-ref" data-citation="${sorted.join(',')}">[${formatNumberRanges(sorted)}]</span>`;
+      return `<span class="citation-ref" data-citation="${sorted.join(',')}">[${formatNumberRanges(sorted, linkNumber)}]</span>`;
     }
   );
 

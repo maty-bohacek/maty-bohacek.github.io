@@ -107,7 +107,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <div className="aspect-[2/1] bg-neutral-200 overflow-hidden">
               <Image
                 src={post.coverImage}
-                alt={post.coverCaption || post.title}
+                alt={post.coverCaption ? '' : post.title}
                 width={1200}
                 height={600}
                 className="w-full h-full object-cover"
