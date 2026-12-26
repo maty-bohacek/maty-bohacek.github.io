@@ -24,25 +24,25 @@ That said, the role of computer scientists and technologists is certainly underg
 
 Hence this blog post. To be very specific about the end goals that I have, which all stem from the above beliefs, below are a few important ones (in no particular order). These inform where I spend my time.
 
-## AI systems can and should be understood.
+## 1. AI systems can and should be understood.
 
 Many insist that contemporary AI systems are inherently black boxes. While they are quite opaque, that doesn't mean they have to be. In fact, we are making strides towards understanding various components and behaviors within these systems.[^3] And as something built by us, we ought to do better. What's more, having a working technology before a working theory of it isn't new; the steam engine is a canonical example of this.
 
-## AI-powered attacks, whether cyber, cognitive, or otherwise, can and will be mitigated.
+## 2. AI-powered attacks, whether cyber, cognitive, or otherwise, can and will be mitigated.
 
 When first introduced, spam and phishing, just like AI slop today, felt like they would upend online communication and shopping forever.[^4] And then, we developed spam filters and additional security protocols, and suddenly they became an annoying, yet contained part of our internet experience. We've solved problems like this before.
 
-## AI should be regulated and governed using our democratic systems, just like any other technology.
+## 3. AI should be regulated and governed using our democratic systems, just like any other technology.
 
 The sheer power imbalance and pervasiveness of AI demand that proper governance be put in place even before it might seem appropriate. Our democratic systems of governance, of course, need to be significantly updated to reflect the pace and reach of AI. While difficult, this is essential if we're being honest about integrating AI prosperously into a free society.
 
 The democratic tradition and ambition that are unique to America make governing AI and ensuring that power stays with the People, in my opinion, one of the great American challenges of the 21st century.
 
-## AI is as good as its stewards.
+## 4. AI is as good as its stewards.
 
 This is connected to the previous point but deserves its own section. When it comes to AI, it feels like we're being sold either a story of utopia or dystopia. While both are theoretically plausible, I think the truth is much more in the middle.[^5] It will take a critical mass of people who genuinely mean well to deliver on the big prosocial promises of AI.
 
-## AI should respect and compensate IP.
+## 5. AI should respect and compensate IP.
 
 While copyright law and its enforcement, similar to our democratic systems, need a revamp to meet the moment, the fundamentals still hold. Holders of IP should be able to decide whether and under what conditions their work is used.[^6] We've been here before with streaming and the music industry.
 
