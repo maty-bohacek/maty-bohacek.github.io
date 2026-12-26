@@ -464,12 +464,10 @@ code {
 }
 
 .blog-content blockquote {
-  border-left: 4px solid var(--color-primary-500);
   padding: 1rem 1.5rem;
   margin: 2rem 0;
-  background: var(--color-primary-50);
-  font-style: italic;
-  color: var(--color-neutral-600);
+  background: var(--color-neutral-50);
+  color: var(--color-neutral-800);
 }
 
 .blog-content blockquote p:last-child {

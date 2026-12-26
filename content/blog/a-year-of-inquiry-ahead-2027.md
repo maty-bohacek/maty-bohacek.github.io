@@ -1,6 +1,6 @@
 ---
 title: "A Year of Inquiry Ahead (2027 Edition)"
-excerpt: "As the new year approaches, I want to reflect on this moment in AI research and take stock of questions and problems that I hope we can tackle in 2027."
+excerpt: "As the new year approaches, I want to reflect on this moment in AI and science, and take stock of questions and problems that I hope we can tackle in 2027."
 date: "2026-12-26T12:00:00"
 category: "Research"
 tags: []
@@ -11,7 +11,7 @@ coverImage: "/images/blog/year-of-inquiry-2027.jpg"
 coverCaption: "With my dear friends Alice and Crystal near Carmel."
 ---
 
-As the new year approaches, I want to reflect on this moment in AI research and take stock of questions and problems that I hope we can tackle in 2027.
+As the new year approaches, I want to reflect on this moment in AI and science, and take stock of questions and problems that I hope we can tackle in 2027.
 
 Being fortunate to travel outside of Silicon Valley regularly, I saw clearly that fear and uncertainty around AI had fully spread beyond its borders and entered the mainstream in early 2026.[^1] Since then, a renewed sense of curiosity and excitement has begun to emerge,[^2] which inspires me tremendously. We can now dare to solve problems that would’ve been foolish to even posit in front of a serious scientific audience a couple of years ago.[^3]
 
@@ -21,11 +21,11 @@ We are traditionally taught to reserve the academic *we* for the list of authors
 
 Just because I get lucky enough for my AI to discover something first, does that mean I should get more credit than someone else, also exploring the space with their AI, maximizing our collective chances of reaching the goal sooner? And what about the people who trained the AI or built the product around it—not to mention the vast collection of human knowledge on top of which all of this AI sits?
 
-As scientists, we undoubtedly have a lot to resolve over the coming years. Perhaps we will establish and announce collaborations on various topics sooner than we might today, in the hopes of people joining the pool.[^5] Perhaps we will (and we certainly should) revise the publishing and incentive models.[^6] And there’s much more on the list.
+As scientists, we undoubtedly have a lot to resolve over the coming years. Perhaps we will start announcing that we work on such-and-such problems sooner than we might today, in the hopes of people joining the pool and bringing along their expertise, resources, and AI agents.[^5] We certainly should revise the publishing and incentive models.[^6] And that’s just barely scratching the surface.
 
-One can look at all these things we have yet to do and feel overwhelmed. It might just be the optimist in me, but I feel excited because we have an opportunity to fundamentally redefine how science is conducted. And that doesn’t happen every day.
+One can look at the above list and feel overwhelmed. It might just be the optimist in me, but I feel excited because we have an opportunity to fundamentally redefine how science is conducted. And that doesn’t happen every day.
 
-This is a living document; I plan to update the below points as new work—mine or anyone else’s—comes out.
+> **This is a living document.** I plan to update the below points as new work, mine or anyone else’s, comes out.
 
 ## 1. Media and Information Forensics
 
@@ -79,7 +79,7 @@ In any case, I’m looking forward to tackling these questions and chronicling b
 
 ### Acknowledgements
 
-I want to thank Emily Cooper and Hany Farid; our conversation on Christmas Day inspired me to put my thoughts in writing. I also want to thank, in alphabetical order, Alex Wang, Alice Heiman, Arvind Narayanan, Evan Ratliff, and Jason Zhang, whose continued conversations with me have shaped and challenged my thinking this past year.
+I want to thank Emily Cooper and Hany Farid; our conversation on Christmas Day inspired me to put my thoughts in writing. I also want to thank, in alphabetical order, Alex Wang, Alice Heiman, Arvind Narayanan, Evan Ratliff, and Jason Zhang; continued conversations with you have shaped and challenged my thinking this past year.
 
 ### Change Log
 
