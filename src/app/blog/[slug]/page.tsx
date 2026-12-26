@@ -67,21 +67,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     <article className="min-h-screen">
       {/* Header */}
       <header className="site-container pt-12 pb-5">
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mb-6 text-sm font-ui text-neutral-500">
+        <div className="flex flex-wrap items-center gap-x-8 gap-y-2 mb-6 text-sm font-ui text-neutral-500">
           <Link href="/blog" className="inline-flex items-center gap-1 hover:text-neutral-900 transition-colors">
             <ChevronLeftIcon />
             Back to Blog
           </Link>
           <span>{post.category}</span>
-          <span>
-            First Published: <time className="whitespace-nowrap" dateTime={post.date}>{formatDate(post.date)}</time>
-            {post.edited.map((date, i) => (
-              <span key={date}>
-                {i === 0 ? '; Edited: ' : '; '}
-                <time className="whitespace-nowrap" dateTime={date}>{formatDate(date)}</time>
-              </span>
-            ))}
-          </span>
+          <time dateTime={post.date}>{formatDate(post.date)}</time>
         </div>
 
         <h1 className="text-2xl font-bold text-neutral-900 leading-snug">
@@ -128,6 +120,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       {/* Content */}
       <div className="site-container py-8">
         <BlogContent content={post.content} />
+        <p className="mt-12 text-sm font-ui text-neutral-500">
+          First Published: <time className="whitespace-nowrap" dateTime={post.date}>{formatDate(post.date)}</time>
+          {post.edited.map((date, i) => (
+            <span key={date}>
+              {i === 0 ? '; Edited: ' : '; '}
+              <time className="whitespace-nowrap" dateTime={date}>{formatDate(date)}</time>
+            </span>
+          ))}
+        </p>
       </div>
     </article>
   );
