@@ -6,7 +6,7 @@ interface BlogContentProps {
   content: string;
 }
 
-// Collapse sorted numbers into ranges: 1,2,3,5 becomes "1–3,5"
+// Collapse sorted numbers into ranges: 1,2,3,5 becomes "1-3,5"
 function formatNumberRanges(sorted: number[], render: (n: number) => string): string {
   const ranges: [number, number][] = [];
   for (const n of sorted) {
@@ -17,7 +17,7 @@ function formatNumberRanges(sorted: number[], render: (n: number) => string): st
       ranges.push([n, n]);
     }
   }
-  return ranges.map(([start, end]) => (start === end ? render(start) : `${render(start)}–${render(end)}`)).join(',');
+  return ranges.map(([start, end]) => (start === end ? render(start) : `${render(start)}-${render(end)}`)).join(',');
 }
 
 function parseFootnotesAndCitations(markdown: string): {
@@ -67,7 +67,7 @@ function parseFootnotesAndCitations(markdown: string): {
     return url ? `<a href="${url}">${n}</a>` : String(n);
   };
 
-  // Adjacent citations share one bracket, like [1–2] or [5,7]
+  // Adjacent citations share one bracket, like [1-2] or [5,7]
   const renderCitations = (text: string) =>
     text.replace(/\[@[^\]]+\](?:[ \t]*\[@[^\]]+\])*/g, (group) => {
       const numbers = Array.from(group.matchAll(/\[@([^\]]+)\]/g), ([, key]) => citationNumbers.get(key)!);
