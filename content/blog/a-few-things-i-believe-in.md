@@ -24,15 +24,15 @@ Below are some more specific beliefs pertaining to AI.
 
 ## AI systems can and should be understood.
 
-Many insist that contemporary AI systems are inherently black boxes. While they are quite opaque, that doesn't mean they have to be. In fact, we are making strides towards understanding various components and behaviors within these systems. And as something built by us, we ought to do better. What's more, having a working technology before a working theory of it isn't new; the steam engine is a canonical example of this.
+Many insist that contemporary AI systems are inherently black boxes. While they are quite opaque, that doesn't mean they have to be. In fact, we are making strides towards understanding various components and behaviors within these systems.[^1] And as something built by us, we ought to do better. What's more, having a working technology before a working theory of it isn't new; the steam engine is a canonical example of this.
 
 ## AI should respect and compensate IP.
 
-While copyright law and its enforcement, similar to our democratic systems, need a revamp to meet the moment, the fundamentals still hold. Holders of IP should be able to decide whether and under what conditions their work is used.[^1] We've been here before with streaming and the music industry.
+While copyright law and its enforcement, similar to our democratic systems, need a revamp to meet the moment, the fundamentals still hold. Holders of IP should be able to decide whether and under what conditions their work is used.[^2] We've been here before with streaming and the music industry.
 
 ## AI-powered attacks, whether cyber, cognitive, or otherwise, can and will be mitigated.
 
-When first introduced, spam and phishing, just like AI slop today, felt like they would upend online communication and shopping forever.[^2] And then, we developed spam filters and additional security protocols, and suddenly they became an annoying, yet contained part of our internet experience. We've solved problems like this before.
+When first introduced, spam and phishing, just like AI slop today, felt like they would upend online communication and shopping forever.[^3] And then, we developed spam filters and additional security protocols, and suddenly they became an annoying, yet contained part of our internet experience. We've solved problems like this before.
 
 ## AI should be regulated and governed using our democratic systems, just like any other technology.
 
@@ -40,10 +40,11 @@ The sheer power imbalance and pervasiveness of AI demand that proper governance 
 
 ## AI is as good as its stewards.
 
-This is connected to the previous point but deserves its own section. When it comes to AI, it feels like we're being sold either a story of utopia or dystopia. While both are theoretically plausible, I think the truth is much more in the middle.[^3] It will take a critical mass of people who genuinely mean well to deliver on the big prosocial promises of AI.
+This is connected to the previous point but deserves its own section. When it comes to AI, it feels like we're being sold either a story of utopia or dystopia. While both are theoretically plausible, I think the truth is much more in the middle.[^4] It will take a critical mass of people who genuinely mean well to deliver on the big prosocial promises of AI.
 
 As a lifelong optimist, I do believe we can and will do good on all of these. I wouldn't be working on AI research if I didn't.
 
-[^1]: Originally, the debate around licensing has focused on the training data, but the more active ground has increasingly become inference-time retrieval. Until both are dealt with, any attempt to solve this issue partially will struggle to find a critical mass of supporters.
-[^2]: See [Spam Wars](https://www.technologyreview.com/2003/07/01/101857/spam-wars/) (MIT Technology Review, 2003) or [Phishing sinks confidence in e-commerce](https://www.computerworld.com/article/1697905/phishing-sinks-confidence-in-e-commerce.html) (Computerworld, 2005) to get a feel for the mood when spam first came around.
-[^3]: Credit for getting me thinking about this goes to Rob Reich—his great class and many follow-up conversations in his office.
+[^1]: By this, I don't mean just the recent progress in the field of Mechanistic Interpretability (MI), as one might think. There's an increasing number of scientists from other disciplines—including cognitive science, psychology, but also social, political, and other sciences—engaging with AI in ways that are increasing our understanding of it, and I have found this work, in many ways, more illuminating than many of the works from MI. And this comes from someone who has published MI work.
+[^2]: Originally, the debate around licensing focused on the training data, but the more active ground has increasingly become inference-time retrieval. Until both are dealt with, any partial solution will struggle to find a critical mass of supporters.
+[^3]: See [Spam Wars](https://www.technologyreview.com/2003/07/01/101857/spam-wars/) (MIT Technology Review, 2003) or [Phishing sinks confidence in e-commerce](https://www.computerworld.com/article/1697905/phishing-sinks-confidence-in-e-commerce.html) (Computerworld, 2005) to get a feel for the mood when spam first came around.
+[^4]: Credit for getting me thinking about this goes to Rob Reich—his great class and many follow-up conversations in his office.
