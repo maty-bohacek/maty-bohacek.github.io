@@ -73,7 +73,9 @@ The appetite for regulating AI [@yougov] [@schumer] will undoubtedly drive much 
 
 ---
 
-TBD
+It’s certainly going to be an exciting and busy year. The list looks long, but something tells me that the pace of research and culture is not slowing down, and so it might even look obsolete by the end of the year.
+
+In any case, I’m looking forward to tackling these questions and chronicling both the process and the progress.
 
 ### Acknowledgements
 
