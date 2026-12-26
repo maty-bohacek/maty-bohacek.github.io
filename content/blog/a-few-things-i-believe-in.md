@@ -16,11 +16,11 @@ coverCaption: "Dolores Park in San Francisco."
 
 Here are a few of my beliefs that shape how I choose problems to work on and how I approach them.
 
-I am generally skeptical of the sense of exceptionalism that many folks in AI—especially those in Silicon Valley—hold. That is not to say that AI isn't unique and unprecedented in some qualities, but rather that this is only true of some aspects, and in others, history offers good parallels that can serve as models for this moment.
-
 I consider myself an optimist. I believe that technology, and AI in particular, can be immensely positive in bridging dispositions and backgrounds in organizing and building a better tomorrow. But that can only happen when developed and deployed carefully; and for the same amount of potential good, there's an equivalent, if not greater, potential of harm that can be caused. That is why I'd rather move slower and avoid breaking things.[^1]
 
-The role of computer scientists and certainly technologists is undergoing a drastic change in its responsibilities and powers. As people have sobered up from the era of "working in tech to make the world a better place,"[^2] I think we, as technologists, ought to do a better job of being transparent about our values and goals.
+I am generally skeptical of the sense of exceptionalism that many folks in AI—especially those in Silicon Valley—hold. That is not to say that AI isn't unique and unprecedented in some qualities, but rather that this is only true of some aspects, and in others, history offers good parallels that can serve as models for this moment.
+
+That said, the role of computer scientists and certainly technologists is undergoing a drastic change in its responsibilities and powers. As people have sobered up from the era of "working in tech to make the world a better place,"[^2] I think we, as technologists, ought to do a better job of being transparent about our values and goals.
 
 Hence this blog post. To be very specific about the end goals that I have, which all stem from the above beliefs, below are a few important ones (in no particular order). These inform where I spend my time.
 
