@@ -19,7 +19,7 @@ In that spirit, I will be updating how I practice science to better meet the mom
 
 We are traditionally taught to reserve the academic *we* for the list of authors of a given piece; I hope we can be bold enough to expand this *we*. That is in part because much of science going forward will be about access to data, compute, and infrastructure,[^4] which will require a bigger collective lift, but also because much of forthcoming scientific discovery will be powered by AI [@unitdistance] [@yeast] [@peptides], where the lines of authorship and contribution blur fast.
 
-Just because I get lucky enough for my AI to discover something first, does that mean I should get more credit than someone else, also exploring the space with their AI, maximizing our collective chances of reaching the goal sooner? Or the people who trained the AI and built the product? And what about the vast collection of human knowledge on top of which all of this AI sits?
+Just because I get lucky enough for my AI to discover something first, does that mean I should get more credit than someone else, also exploring the space with their AI, maximizing our collective chances of reaching the goal sooner? And what about the people who trained the AI or built the product around it—not to mention the vast collection of human knowledge on top of which all of this AI sits?
 
 As scientists, we undoubtedly have a lot to resolve over the coming years. Perhaps we will establish and announce collaborations on various topics sooner than we might today, in the hopes of people joining the pool.[^5] Perhaps we will (and we certainly should) revise the publishing and incentive models.[^6] And there’s much more on the list.
 
