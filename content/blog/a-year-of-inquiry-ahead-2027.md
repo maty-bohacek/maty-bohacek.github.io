@@ -7,6 +7,7 @@ tags: []
 interests:
   - "mediation-communication-integrity"
   - "alignment-governance"
+coverImage: "/images/blog/year-of-inquiry-2027.jpg"
 ---
 
 Looking ahead at the upcoming year, I want to take stock of questions and problems that I hope we can tackle this year.
