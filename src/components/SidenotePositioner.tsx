@@ -73,31 +73,34 @@ export default function SidenotePositioner({
 
         citationRefs.forEach((ref) => {
           const refRect = ref.getBoundingClientRect();
-          const citationId = ref.getAttribute('data-citation');
+          // One reference can cite several notes, e.g. data-citation="1,2"
+          const citationIds = (ref.getAttribute('data-citation') || '').split(',');
 
-          // Find the matching sidenote by data-for attribute
-          const sidenote = Array.from(citationNotes).find(
-            (note) => note.getAttribute('data-for') === citationId
-          ) as HTMLElement;
+          citationIds.forEach((citationId) => {
+            // Find the matching sidenote by data-for attribute
+            const sidenote = Array.from(citationNotes).find(
+              (note) => note.getAttribute('data-for') === citationId
+            ) as HTMLElement;
 
-          if (sidenote && !sidenote.dataset.positioned) {
-            // Calculate position relative to container
-            let targetTop = refRect.top - containerRect.top;
+            if (sidenote && !sidenote.dataset.positioned) {
+              // Calculate position relative to container
+              let targetTop = refRect.top - containerRect.top;
 
-            // Adjust for sidenote height to center it with the reference
-            const sidenoteHeight = sidenote.offsetHeight;
-            targetTop -= sidenoteHeight / 4;
+              // Adjust for sidenote height to center it with the reference
+              const sidenoteHeight = sidenote.offsetHeight;
+              targetTop -= sidenoteHeight / 4;
 
-            // Keep each note below the one before it
-            targetTop = Math.max(targetTop, previousBottom + 8);
-            previousBottom = targetTop + sidenoteHeight;
+              // Keep each note below the one before it
+              targetTop = Math.max(targetTop, previousBottom + 8);
+              previousBottom = targetTop + sidenoteHeight;
 
-            sidenote.style.position = 'absolute';
-            sidenote.style.top = `${targetTop}px`;
-            sidenote.style.left = '0';
-            sidenote.style.width = '100%';
-            sidenote.dataset.positioned = 'true';
-          }
+              sidenote.style.position = 'absolute';
+              sidenote.style.top = `${targetTop}px`;
+              sidenote.style.left = '0';
+              sidenote.style.width = '100%';
+              sidenote.dataset.positioned = 'true';
+            }
+          });
         });
       }
     };
