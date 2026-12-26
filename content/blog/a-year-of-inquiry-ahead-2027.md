@@ -77,7 +77,7 @@ TBD
 
 ### Acknowledgements
 
-TBD
+I want to thank Hany Farid and Emily Cooper; our conversation on Christmas Day inspired me to put my thoughts in writing. I also want to thank, in alphabetical order, Alice Heiman, Arvind Narayanan, Evan Ratliff, Alex Wang, and Jason Zhang, whose continued conversations with me have shaped and challenged my thinking this past year.
 
 ### Change Log
 
@@ -89,8 +89,8 @@ TBD
 [^4]: Some work is already underway [@nairr] [@ndif], but more is needed.
 [^5]: This is inspired by Terence Tao’s call for collaborators [@tao], which resulted in a successful paper with 34 authors on it [@etp].
 [^6]: Some of the AI conferences are experimenting with new models of peer review and publishing [@aaai] [@neurips], as are some journals [@tmi]. The value of publishing a paper in a top venue—perhaps with the exception of the likes of Nature and Science—will go down drastically, and so we have to reconsider where and how to communicate our science.
-[^7]: By this I mean not just the private sector, but critically also the work of our great universities!
-[^8]: This, of course, needs to go hand in hand with an increased investment in AI literacy, among other things.
+[^7]: By this I mean not just the private sector, but critically also the work of our great universities, whose funding has been cut. Besides their importance for training future researchers and engineers, they can also fulfill a lot of the new monitoring roles required for effective governance.
+[^8]: This, of course, needs to go hand in hand with an increased investment in AI literacy, so that citizens understand both the importance of governance and its more practical mechanics. In this sense, the very detached reporting about AI is doing more harm than good.
 
 [@time]: [How AI Backlash Shaped the 2026 Midterms](https://time.com/article/2026/11/04/midterm-elections-results-ai-industry-data-centers/) (TIME)
 [@cbs]: [Timothée Chalamet calls for AI guardrails during “Saturday Night Live” end speech](https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/) (CBS News)
