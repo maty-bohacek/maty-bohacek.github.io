@@ -20,7 +20,7 @@ I consider myself an optimist. I believe that technology, and AI in particular, 
 
 I am generally skeptical of the sense of exceptionalism that many folks in AI—especially those in Silicon Valley—hold. That is not to say that AI isn't unique and unprecedented in some qualities, but rather that this is only true of some aspects, and in others, history offers good parallels that can serve as models for this moment.
 
-That said, the role of computer scientists and certainly technologists is undergoing a drastic change in its responsibilities and powers. As people have sobered up from the era of "working in tech to make the world a better place,"[^2] I think we, as technologists, ought to do a better job of being transparent about our values and goals.
+That said, the role of computer scientists and technologists is certainly undergoing a drastic change in its responsibilities and powers. As people have sobered up from the era of "working in tech to make the world a better place,"[^2] I think we, as technologists, ought to do a better job of being transparent about our values and goals.
 
 Hence this blog post. To be very specific about the end goals that I have, which all stem from the above beliefs, below are a few important ones (in no particular order). These inform where I spend my time.
 
