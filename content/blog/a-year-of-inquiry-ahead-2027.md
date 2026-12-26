@@ -1,5 +1,5 @@
 ---
-title: "A Year of Inquiry Ahead: 2027"
+title: "A Year of Inquiry Ahead (2027 Edition)"
 excerpt: "Looking ahead at the upcoming year, I want to take stock of questions and problems that I hope we can tackle this year."
 date: "2026-12-26T12:00:00"
 category: "Research"
