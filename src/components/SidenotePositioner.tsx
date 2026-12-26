@@ -37,7 +37,7 @@ export default function SidenotePositioner({
 
       if (footnotesColumn) {
         const footnoteNotes = footnotesColumn.querySelectorAll('.sidenote');
-        const usedPositions: number[] = [];
+        let previousBottom = -Infinity;
 
         footnoteRefs.forEach((ref, index) => {
           const refRect = ref.getBoundingClientRect();
@@ -51,15 +51,10 @@ export default function SidenotePositioner({
             const sidenoteHeight = sidenote.offsetHeight;
             targetTop -= sidenoteHeight / 4;
 
-            // Collision detection: ensure sidenotes don't overlap
-            const minGap = 8; // minimum gap between sidenotes
-            for (const usedPos of usedPositions) {
-              if (targetTop < usedPos + sidenoteHeight + minGap && targetTop > usedPos - sidenoteHeight - minGap) {
-                targetTop = usedPos + sidenoteHeight + minGap;
-              }
-            }
+            // Keep each note below the one before it
+            targetTop = Math.max(targetTop, previousBottom + 8);
+            previousBottom = targetTop + sidenoteHeight;
 
-            usedPositions.push(targetTop);
             sidenote.style.position = 'absolute';
             sidenote.style.top = `${targetTop}px`;
             sidenote.style.right = '0';
@@ -74,7 +69,7 @@ export default function SidenotePositioner({
 
       if (citationsColumn) {
         const citationNotes = citationsColumn.querySelectorAll('.sidenote');
-        const usedPositions: number[] = [];
+        let previousBottom = -Infinity;
 
         citationRefs.forEach((ref) => {
           const refRect = ref.getBoundingClientRect();
@@ -93,15 +88,10 @@ export default function SidenotePositioner({
             const sidenoteHeight = sidenote.offsetHeight;
             targetTop -= sidenoteHeight / 4;
 
-            // Collision detection: ensure sidenotes don't overlap
-            const minGap = 8;
-            for (const usedPos of usedPositions) {
-              if (targetTop < usedPos + sidenoteHeight + minGap && targetTop > usedPos - sidenoteHeight - minGap) {
-                targetTop = usedPos + sidenoteHeight + minGap;
-              }
-            }
+            // Keep each note below the one before it
+            targetTop = Math.max(targetTop, previousBottom + 8);
+            previousBottom = targetTop + sidenoteHeight;
 
-            usedPositions.push(targetTop);
             sidenote.style.position = 'absolute';
             sidenote.style.top = `${targetTop}px`;
             sidenote.style.left = '0';
