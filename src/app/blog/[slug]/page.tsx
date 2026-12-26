@@ -78,10 +78,6 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           {post.title}
         </h1>
 
-        <p className="text-base text-neutral-600 leading-relaxed">
-          {post.excerpt}
-        </p>
-
         {post.tags.length > 0 && (
           <div className="flex flex-wrap gap-2 mt-4">
             {post.tags.map((tag) => (
