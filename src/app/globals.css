@@ -464,7 +464,7 @@ code {
 }
 
 .blog-content blockquote {
-  border-left: 4px solid var(--color-primary-500);
+  border: 1px solid var(--color-primary-500);
   padding: 1rem 1.5rem;
   margin: 2rem 0;
   background: var(--color-primary-50);
