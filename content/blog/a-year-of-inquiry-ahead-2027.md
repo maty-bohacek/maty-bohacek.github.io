@@ -75,6 +75,10 @@ The appetite for regulating AI [@yougov] [@schumer] will undoubtedly drive much 
 
 TBD
 
+### Acknowledgements
+
+TBD
+
 ### Change Log
 
 **December 26, 2026.** First published.
