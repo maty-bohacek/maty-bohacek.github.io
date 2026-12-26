@@ -40,6 +40,8 @@ When first introduced, spam and phishing, just like AI slop today, felt like the
 
 The sheer power imbalance and pervasiveness of AI demand that proper governance be put in place even before it might seem appropriate. Our democratic systems of governance, of course, need to be significantly updated to reflect the pace and reach of AI. While difficult, this is essential if we're being honest about integrating AI prosperously into a free society.
 
+The democratic tradition and ambition that are unique to America make governing AI and ensuring that power stays with the People, in my opinion, one of the great American challenges of the 21st century.
+
 ## AI is as good as its stewards.
 
 This is connected to the previous point but deserves its own section. When it comes to AI, it feels like we're being sold either a story of utopia or dystopia. While both are theoretically plausible, I think the truth is much more in the middle.[^6] It will take a critical mass of people who genuinely mean well to deliver on the big prosocial promises of AI.
