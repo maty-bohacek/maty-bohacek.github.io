@@ -41,11 +41,11 @@ Media and information forensics (sometimes called digital forensics or media int
 
 Unlike the popular understanding of AI as a tool, many indicators now suggest that it is assuming the role of information infrastructure. Reflecting this requires a build-up of a new critical mass to study and shape this infrastructure; more practically, in the research domain, the following are promising questions for this year:
 
-**2a. Groundwork.** What theoretical and infrastructural groundwork does this new subfield need? We know a great deal about how search engines and social media platforms rank and distribute information; it is less clear how much of that carries over to systems that write the answers themselves.
+**2a. Groundwork.** What theoretical and infrastructural groundwork does this new subfield need? We know a great deal about the mechanics and impact of previous information infrastructure technologies, but less is known about how much transfers to AI systems.
 
-**2b. Expertise and Authority.** How does AI impact who is seen as an expert and which sources are treated as authoritative? When people ask a chatbot to recommend a doctor, summarize the news, or suggest a scholar to read, it chooses who gets surfaced, often without explaining why.
+**2b. Expertise and Authority.** How does AI impact who is seen as an expert and which institutions and sources are treated as authoritative? As AI chatbots replace search engines, recommendations for news, doctors, or reading can suddenly shift whose work is surfaced and how authority is distributed.
 
-**2c. Citing AI.** How do we prepare for the time when we start citing AI chatbots and other AI-powered systems? A citation assumes that others can go back to the same source, but a chatbot’s answer may change with the model version, the wording of the prompt, or the person asking.
+**2c. Citing AI.** How do we prepare for the time when we start citing AI chatbots and other AI-powered systems? As banal as it is, a citation assumes a lot about its source’s longevity, accessibility, and consistency—many of these assumptions may no longer hold. The stance here is not normative; the goal is very much to prepare us to do this productively and perhaps even improve on the way we cite sources today.
 
 **2d. Information Commons.** How should we rethink the political economy of the information commons? AI systems draw on journalism, encyclopedias, and online forums, but may send fewer people back to them. Who, then, sustains the information that everyone (including AI) relies on?
 
