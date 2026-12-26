@@ -71,6 +71,14 @@ The appetite for regulating AI [@yougov] [@schumer] will undoubtedly drive much 
 
 **4c. Open Research Infrastructure.** How do we build open infrastructure for conducting alignment and governance research outside of the AI labs, which currently hold a monopoly over it?
 
+### Acknowledgements
+
+X
+
+### Change Log
+
+**December 26, 2026.** First published.
+
 [^1]: From largely shaping the policy debate in the midterm election [@time] to appearing in Timothée Chalamet’s closing remarks on SNL [@cbs], ours is a subject of mainstream public interest.
 [^2]: The field perhaps most exposed to sudden change due to AI in 2026 is math. I recommend the following pieces if you struggle to find curiosity in the undeniable uncertainty: [How 2026 changed math forever](https://www.scientificamerican.com/article/how-2026-changed-math-forever/) and [A New Dawn for Mathematical Progress](https://www.noemamag.com/a-new-dawn-for-mathematical-progress/).
 [^3]: For example, the Riemann hypothesis was deemed a problem with little to no traction just a couple of years (and even months) [@quanta] [@sciam-may] before it got solved in November of 2026 [@sciam-nov].
