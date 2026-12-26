@@ -4,6 +4,7 @@ import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://matybohacek.com'),
   title: {
     default: 'Maty Bohacek',
     template: '%s | Maty Bohacek',
