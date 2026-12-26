@@ -1,6 +1,6 @@
 ---
 title: "A Few Things I Believe In"
-excerpt: "Here are a few of my beliefs that shape how I choose and approach research problems."
+excerpt: "Here are a few of my beliefs that shape how I choose problems to work on and how I approach them."
 date: "2026-05-05T12:00:00"
 edited:
   - "2026-12-25T12:00:00"
@@ -14,7 +14,7 @@ coverImage: "/images/blog/san-francisco.jpg"
 coverCaption: "Dolores Park in San Francisco."
 ---
 
-Here are a few of my beliefs that shape how I choose and approach research problems.
+Here are a few of my beliefs that shape how I choose problems to work on and how I approach them.
 
 I am generally skeptical of the sense of exceptionalism that many folks in AI—especially those in Silicon Valley—hold. That is not to say that AI isn't unique and unprecedented in some qualities, but rather that this is only true of some aspects, and in others, history offers good parallels that can serve as models for this moment.
 
