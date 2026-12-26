@@ -29,51 +29,51 @@ This is a living document; I plan to update the below points as new work—mine 
 
 Media and information forensics (sometimes called digital forensics or media integrity) is where I started my academic work. This has always been a unique and fast-paced field, in large part due to its adversarial nature, but the last year in AI has challenged some of its assumptions and operating principles, which deserve careful consideration. In particular, these points appear to be of utmost importance:
 
-1a. As the notion of AI-generated content and information changes (e.g., as a result of frontier AI models powering rendering engines, which is unlike the diffusion-type AI generation [@b1rkh0ff] [@danielzambrini]), how should the goals and role of this field update?
+**1a.** As the notion of AI-generated content and information changes (e.g., as a result of frontier AI models powering rendering engines, which is unlike the diffusion-type AI generation [@b1rkh0ff] [@danielzambrini]), how should the goals and role of this field update?
 
-1b. As more powerful AI models unlock new kinds of forensic analyses (e.g., searching for patterns in subtle signals through vast datasets at a scale that was theoretically plausible but impractical at scale [@neevjain] or offering step-change improvements in existing problems like lip reading [@robtimus]), what new methods can the field develop? What are the ramifications on surveillance, security, and privacy?
+**1b.** As more powerful AI models unlock new kinds of forensic analyses (e.g., searching for patterns in subtle signals through vast datasets at a scale that was theoretically plausible but impractical at scale [@neevjain] or offering step-change improvements in existing problems like lip reading [@robtimus]), what new methods can the field develop? What are the ramifications on surveillance, security, and privacy?
 
-1c. Moving from artifact forensics to interaction and behavioral forensics. As agents begin operating across text, voice, and other protocols—or orchestrating entire information environments—how do we forensically audit agency, coordination, authorization, or intent?
+**1c.** Moving from artifact forensics to interaction and behavioral forensics. As agents begin operating across text, voice, and other protocols—or orchestrating entire information environments—how do we forensically audit agency, coordination, authorization, or intent?
 
 ## 2. AI as Information Infrastructure
 
 Unlike the popular understanding of AI as a tool, many indicators now suggest that it is assuming the role of information infrastructure. Reflecting this requires a build-up of a new critical mass to study and shape this infrastructure; more practically, in the research domain, the following are auspicious goals for this year:
 
-2a. Laying the theoretical and infrastructural groundwork for this new subfield.
+**2a.** Laying the theoretical and infrastructural groundwork for this new subfield.
 
-2b. Understanding the impacts on expertise and authority.
+**2b.** Understanding the impacts on expertise and authority.
 
-2c. Preparing us for the time when we start citing AI chatbots and other AI-powered systems.
+**2c.** Preparing us for the time when we start citing AI chatbots and other AI-powered systems.
 
-2d. Rethinking the political economy of the information commons.
+**2d.** Rethinking the political economy of the information commons.
 
 ## 3. AI in Discourse and Culture
 
 AI has so far been mainly understood as a subject of discourse and culture, but we have maintained that it is already a critical actor in them as well. However, the work here has so far been mainly empirical. The following points are good goals for this year:
 
-3a. Theoretical grounding and methods for AI as a cultural actor, not just a subject.
+**3a.** Theoretical grounding and methods for AI as a cultural actor, not just a subject.
 
-3b. To the extent that AI is also a subject, mapping and improving how its understanding is shaped.
+**3b.** To the extent that AI is also a subject, mapping and improving how its understanding is shaped.
 
-3c. Auditing and pluralizing AI mediation.
+**3c.** Auditing and pluralizing AI mediation.
 
-3d. Preserving legitimate public spheres amid synthetic publics.
+**3d.** Preserving legitimate public spheres amid synthetic publics.
 
 ## 4. AI Governance and Alignment
 
 The appetite for regulating AI is undoubtedly going to render much of the work in the new Congress. This is a good development. However, the many nuances of AI will require that many communities step up to shape this regulation in a way that will allow for (1) the US to continue leading the sector without losing its innovativeness,[^2] (2) the People to have active and transparent access to the governance process,[^3] and (3) open-source communities to continue thriving. More practically, the following questions are of utmost importance:
 
-4a. Do we even have the technical capacity to implement functional democratic governance of AI?
+**4a.** Do we even have the technical capacity to implement functional democratic governance of AI?
 
-4b. Are AI constitutions or model specs the right instruments for steering and inspecting what the model ought to do?
+**4b.** Are AI constitutions or model specs the right instruments for steering and inspecting what the model ought to do?
 
-4c. Building open infrastructure for conducting alignment and governance research outside of the AI labs, which currently hold a monopoly over it.
+**4c.** Building open infrastructure for conducting alignment and governance research outside of the AI labs, which currently hold a monopoly over it.
 
 [^1]: From largely shaping the policy debate in the midterm election to appearing in Chalamet’s closing monologue of SNL, ours is a subject of mainstream public interest.
 [^2]: By this I mean not just the private sector, but critically also the work of our great universities!
 [^3]: This, of course, needs to go hand in hand with an increased investment in AI literacy, among others.
 
-[@b1rkh0ff]: [Post on X](https://x.com/b1rkh0ff/status/2135094215923130583)
-[@danielzambrini]: [Post on X](https://x.com/danielzambrini/status/2135553235389727179)
-[@neevjain]: [Post on X](https://x.com/neevjain/status/2135453798953033818)
-[@robtimus]: [Post on X](https://x.com/_robtimus_/status/2133693621341737206)
+[@b1rkh0ff]: [@b1rkh0ff on X](https://x.com/b1rkh0ff/status/2135094215923130583)
+[@danielzambrini]: [@danielzambrini on X](https://x.com/danielzambrini/status/2135553235389727179)
+[@neevjain]: [@neevjain on X](https://x.com/neevjain/status/2135453798953033818)
+[@robtimus]: [@\_robtimus\_ on X](https://x.com/_robtimus_/status/2133693621341737206)

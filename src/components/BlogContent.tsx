@@ -38,13 +38,22 @@ function parseFootnotesAndCitations(markdown: string): {
     '<sup class="footnote-ref" data-footnote="$1">$1</sup>'
   );
 
-  // Replace citation references [@key] with styled spans
-  cleanedMarkdown = cleanedMarkdown.replace(
-    /\[@([^\]]+)\]/g,
-    '<span class="citation-ref" data-citation="$1">[$1]</span>'
-  );
+  // Number citations [@key] in order of first appearance, like [1]
+  const citationNumbers = new Map<string, string>();
+  cleanedMarkdown = cleanedMarkdown.replace(/\[@([^\]]+)\]/g, (_, key: string) => {
+    if (!citationNumbers.has(key)) {
+      citationNumbers.set(key, String(citationNumbers.size + 1));
+    }
+    const number = citationNumbers.get(key);
+    return `<span class="citation-ref" data-citation="${number}">[${number}]</span>`;
+  });
 
-  return { cleanedMarkdown, footnotes, citations };
+  const numberedCitations = citations
+    .filter(({ id }) => citationNumbers.has(id))
+    .map(({ id, text }) => ({ id: citationNumbers.get(id)!, text }))
+    .sort((a, b) => Number(a.id) - Number(b.id));
+
+  return { cleanedMarkdown, footnotes, citations: numberedCitations };
 }
 
 async function markdownToHtml(markdown: string): Promise<string> {
