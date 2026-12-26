@@ -6,6 +6,20 @@ interface BlogContentProps {
   content: string;
 }
 
+// Collapse sorted numbers into ranges: 1,2,3,5 becomes "1–3,5"
+function formatNumberRanges(sorted: number[]): string {
+  const ranges: [number, number][] = [];
+  for (const n of sorted) {
+    const last = ranges[ranges.length - 1];
+    if (last && n === last[1] + 1) {
+      last[1] = n;
+    } else {
+      ranges.push([n, n]);
+    }
+  }
+  return ranges.map(([start, end]) => (start === end ? `${start}` : `${start}–${end}`)).join(',');
+}
+
 function parseFootnotesAndCitations(markdown: string): {
   cleanedMarkdown: string;
   footnotes: { id: string; text: string }[];
@@ -38,13 +52,29 @@ function parseFootnotesAndCitations(markdown: string): {
     '<sup class="footnote-ref" data-footnote="$1">$1</sup>'
   );
 
-  // Replace citation references [@key] with styled spans
+  // Number citations [@key] in order of first appearance. Adjacent ones share
+  // one bracket, like [1–2] or [5,7]
+  const citationNumbers = new Map<string, string>();
   cleanedMarkdown = cleanedMarkdown.replace(
-    /\[@([^\]]+)\]/g,
-    '<span class="citation-ref" data-citation="$1">[$1]</span>'
+    /\[@[^\]]+\](?:[ \t]*\[@[^\]]+\])*/g,
+    (group) => {
+      const numbers = Array.from(group.matchAll(/\[@([^\]]+)\]/g), ([, key]) => {
+        if (!citationNumbers.has(key)) {
+          citationNumbers.set(key, String(citationNumbers.size + 1));
+        }
+        return Number(citationNumbers.get(key));
+      });
+      const sorted = Array.from(new Set(numbers)).sort((a, b) => a - b);
+      return `<span class="citation-ref" data-citation="${sorted.join(',')}">[${formatNumberRanges(sorted)}]</span>`;
+    }
   );
 
-  return { cleanedMarkdown, footnotes, citations };
+  const numberedCitations = citations
+    .filter(({ id }) => citationNumbers.has(id))
+    .map(({ id, text }) => ({ id: citationNumbers.get(id)!, text }))
+    .sort((a, b) => Number(a.id) - Number(b.id));
+
+  return { cleanedMarkdown, footnotes, citations: numberedCitations };
 }
 
 async function markdownToHtml(markdown: string): Promise<string> {
