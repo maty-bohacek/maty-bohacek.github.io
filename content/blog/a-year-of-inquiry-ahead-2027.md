@@ -77,7 +77,7 @@ TBD
 
 ### Acknowledgements
 
-TBD
+I want to thank Hany Farid and Emily Cooper, whose conversation with me on Christmas Day inspired me to put my thoughts in writing. I also want to thank, in alphabetical order, Alex, Alice, Arvind, Evan, and Jason, with whom continued conversations have shaped and challenged my thinking this past year.
 
 ### Change Log
 
