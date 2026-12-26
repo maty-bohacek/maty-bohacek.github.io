@@ -2,6 +2,8 @@
 title: "A Few Things I Believe In"
 excerpt: "Here are a few of my beliefs that shape how I choose and approach research problems."
 date: "2026-05-05T12:00:00"
+edited:
+  - "2026-12-25T12:00:00"
 category: "Miscellaneous"
 tags: []
 interests:

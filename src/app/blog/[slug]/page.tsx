@@ -47,6 +47,14 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   };
 }
 
+function formatDate(date: string): string {
+  return new Date(date).toLocaleDateString('en-US', {
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+  });
+}
+
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { slug } = await params;
   const post = getBlogPostBySlug(slug);
@@ -55,23 +63,25 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     notFound();
   }
 
-  const formattedDate = new Date(post.date).toLocaleDateString('en-US', {
-    month: 'long',
-    day: 'numeric',
-    year: 'numeric',
-  });
-
   return (
     <article className="min-h-screen">
       {/* Header */}
       <header className="site-container pt-12 pb-5">
-        <div className="flex flex-wrap items-center gap-x-8 gap-y-2 mb-6 text-sm font-ui text-neutral-500">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mb-6 text-sm font-ui text-neutral-500">
           <Link href="/blog" className="inline-flex items-center gap-1 hover:text-neutral-900 transition-colors">
             <ChevronLeftIcon />
             Back to Blog
           </Link>
           <span>{post.category}</span>
-          <time dateTime={post.date}>{formattedDate}</time>
+          <span>
+            First Published: <time className="whitespace-nowrap" dateTime={post.date}>{formatDate(post.date)}</time>
+            {post.edited.map((date, i) => (
+              <span key={date}>
+                {i === 0 ? '; Edited: ' : '; '}
+                <time className="whitespace-nowrap" dateTime={date}>{formatDate(date)}</time>
+              </span>
+            ))}
+          </span>
         </div>
 
         <h1 className="text-2xl font-bold text-neutral-900 leading-snug">
