@@ -68,7 +68,7 @@ export interface BlogPost {
   content: string;
   date: string;
   edited: string[];
-  category: 'Research' | 'AI & Democracy' | 'Books' | 'Movies' | 'Miscellaneous';
+  category: 'Research' | 'AI & Democracy' | 'Books' | 'Movies' | 'Misc';
   tags: string[];
   interests?: string[];
   coverImage?: string;

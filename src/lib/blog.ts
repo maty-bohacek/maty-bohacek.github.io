@@ -34,7 +34,7 @@ export function getBlogPosts(): BlogPost[] {
           content,
           date: data.date || new Date().toISOString(),
           edited: data.edited || [],
-          category: data.category || 'Miscellaneous',
+          category: data.category || 'Misc',
           tags: data.tags || [],
           interests: data.interests || [],
           coverImage: data.coverImage || undefined,
@@ -75,7 +75,7 @@ export function getBlogPostBySlug(slug: string): BlogPost | null {
       content,
       date: data.date || new Date().toISOString(),
       edited: data.edited || [],
-      category: data.category || 'Miscellaneous',
+      category: data.category || 'Misc',
       tags: data.tags || [],
       interests: data.interests || [],
       coverImage: data.coverImage || undefined,
@@ -102,5 +102,5 @@ export function getAllTags(): string[] {
 }
 
 export function getAllCategories(): string[] {
-  return ['Research', 'Impact', 'Miscellaneous'];
+  return ['Research', 'Impact', 'Misc'];
 }

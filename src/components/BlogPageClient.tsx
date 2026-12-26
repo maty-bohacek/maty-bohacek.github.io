@@ -27,7 +27,7 @@ export default function BlogPageClient({ posts, interestOptions }: BlogPageClien
     setSelectedInterests(interestParam ? interestParam.split(',').filter(Boolean) : []);
   }, [interestParam]);
 
-  const categories = ['Research', 'AI & Democracy', 'Books', 'Movies', 'Miscellaneous'];
+  const categories = ['Research', 'AI & Democracy', 'Books', 'Movies', 'Misc'];
 
   const filteredPosts = useMemo(() => {
     return posts.filter((post) => {
