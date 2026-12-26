@@ -71,10 +71,6 @@ The appetite for regulating AI [@yougov] [@schumer] will undoubtedly drive much 
 
 **4c. Open Research Infrastructure.** How do we build open infrastructure for conducting alignment and governance research outside of the AI labs, which currently hold a monopoly over it?
 
-### Acknowledgements
-
-X
-
 ### Change Log
 
 **December 26, 2026.** First published.
