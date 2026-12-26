@@ -25,7 +25,7 @@ As scientists, we undoubtedly have a lot to resolve over the coming years. Perha
 
 One can look at the above list and feel overwhelmed. It might just be the optimist in me, but I feel excited because we have an opportunity to fundamentally redefine how science is conducted. And that doesn’t happen every day.
 
-> This is a living document. I plan to update the below points as new work, mine or anyone else’s, comes out.
+> **This is a living document.** I plan to update the below points as new work, mine or anyone else’s, comes out.
 
 ## 1. Media and Information Forensics
 
