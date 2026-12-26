@@ -40,6 +40,8 @@ The sheer power imbalance and pervasiveness of AI demand that proper governance 
 
 ## AI is as good as its stewards.
 
-This is connected to the previous point but deserves its own section. When it comes to AI, it feels like we're being sold either a story of utopia or dystopia. While both are theoretically plausible, I think the truth is much more in the middle. It will take a critical mass of people who genuinely mean well to deliver on the big prosocial promises of AI.
+This is connected to the previous point but deserves its own section. When it comes to AI, it feels like we're being sold either a story of utopia or dystopia. While both are theoretically plausible, I think the truth is much more in the middle.[^1] It will take a critical mass of people who genuinely mean well to deliver on the big prosocial promises of AI.
 
 As a lifelong optimist, I do believe we can and will do good on all of these. I wouldn't be working on AI research if I didn't.
+
+[^1]: Credit for getting me thinking about this goes to Rob Reich—his great class and many follow-up conversations in his office.
