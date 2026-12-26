@@ -79,7 +79,7 @@ In any case, I’m looking forward to tackling these questions and chronicling b
 
 ### Acknowledgements
 
-I want to thank Emily Cooper and Hany Farid; our conversation on Christmas Day inspired me to put my thoughts in writing. I also want to thank, in alphabetical order, Alex Wang, Alice Heiman, Arvind Narayanan, Evan Ratliff, and Jason Zhang, whose continued conversations with me have shaped and challenged my thinking this past year.
+I want to thank Emily Cooper and Hany Farid; our conversation on Christmas Day inspired me to put my thoughts in writing. I also want to thank, in alphabetical order, Alex Wang, Alice Heiman, Arvind Narayanan, Evan Ratliff, and Jason Zhang; continued conversations with you have shaped and challenged my thinking this past year.
 
 ### Change Log
 
