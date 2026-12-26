@@ -688,6 +688,15 @@ code {
   color: var(--color-neutral-600);
 }
 
+.sidenote-text a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.sidenote-text a:hover {
+  color: var(--color-neutral-900);
+}
+
 /* Footnote and citation references in text */
 .footnote-ref {
   font-size: 0.75em;
@@ -726,11 +735,6 @@ code {
     display: none;
   }
 
-  /* Show footnotes/citations inline on mobile */
-  .blog-content .footnote-ref::after {
-    content: attr(data-footnote);
-  }
-
   /* Add mobile footnotes section at bottom */
   .blog-article-container::after {
     content: '';
@@ -741,6 +745,16 @@ code {
 
 /* Mobile: Show collected notes at bottom */
 @media (max-width: 1024px) {
+  .blog-article-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .blog-article-container .blog-content {
+    order: -1;
+    min-width: 0;
+  }
+
   .blog-sidenotes {
     display: block;
     text-align: left;

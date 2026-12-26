@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 
 interface Sidenote {
   id: string;
-  text: string;
+  html: string;
 }
 
 interface SidenotePositionerProps {
@@ -135,7 +135,7 @@ export default function SidenotePositioner({
         {footnotes.map((fn) => (
           <div key={fn.id} className="sidenote" data-for={fn.id}>
             <span className="sidenote-number">{fn.id}</span>
-            <span className="sidenote-text">{fn.text}</span>
+            <span className="sidenote-text" dangerouslySetInnerHTML={{ __html: fn.html }} />
           </div>
         ))}
       </aside>
@@ -148,7 +148,7 @@ export default function SidenotePositioner({
         {citations.map((cit) => (
           <div key={cit.id} className="sidenote citation" data-for={cit.id}>
             <span className="sidenote-key">[{cit.id}]</span>
-            <span className="sidenote-text">{cit.text}</span>
+            <span className="sidenote-text" dangerouslySetInnerHTML={{ __html: cit.html }} />
           </div>
         ))}
       </aside>
