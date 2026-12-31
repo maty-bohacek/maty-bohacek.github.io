@@ -3,8 +3,9 @@ import Link from 'next/link';
 export interface UpcomingEvent {
   id: string;
   date: string;
+  endDate?: string; // Last day, for multi-day events
   title: string;
-  type: 'talk' | 'conference' | 'workshop' | 'event' | 'panel' | 'poster';
+  type: 'talk' | 'keynote' | 'conference' | 'workshop' | 'event' | 'panel' | 'poster';
   location?: string;
   link?: string;
 }
@@ -15,6 +16,7 @@ interface UpcomingItemProps {
 
 const typeStyles = {
   talk: { bg: 'bg-primary-100', text: 'text-primary-700', label: 'Talk' },
+  keynote: { bg: 'bg-primary-100', text: 'text-primary-700', label: 'Keynote' },
   conference: { bg: 'bg-swiss-blue/10', text: 'text-swiss-blue', label: 'Conference' },
   workshop: { bg: 'bg-swiss-orange/10', text: 'text-swiss-orange', label: 'Workshop' },
   event: { bg: 'bg-swiss-pink/10', text: 'text-swiss-pink', label: 'Event' },
@@ -23,15 +25,17 @@ const typeStyles = {
 };
 
 export default function UpcomingItem({ event }: UpcomingItemProps) {
-  const { date, title, type, location, link } = event;
+  const { date, endDate, title, type, location, link } = event;
   const style = typeStyles[type];
 
-  const dateObj = new Date(date);
-  const formattedDate = dateObj.toLocaleDateString('en-US', {
+  // Dates are plain days, parsed as UTC midnight, so format them in UTC too.
+  // A range collapses what the two days share, e.g. "Apr 3 – 4, 2027".
+  const formattedDate = new Intl.DateTimeFormat('en-US', {
     month: 'short',
     day: 'numeric',
     year: 'numeric',
-  });
+    timeZone: 'UTC',
+  }).formatRange(new Date(date), new Date(endDate || date));
 
   const content = (
     <div className="group">

@@ -62,5 +62,80 @@
     "type": "talk",
     "location": "San Francisco, CA",
     "link": null
+  },
+  {
+    "id": "wacv-signal-2027",
+    "date": "2027-01-04",
+    "title": "SIGNAL Workshop at WACV",
+    "type": "talk",
+    "location": "Orlando, FL",
+    "link": null
+  },
+  {
+    "id": "move-fast-do-no-harm-2027",
+    "date": "2027-01-11",
+    "title": "Move Fast, Do No Harm",
+    "type": "event",
+    "location": "Washington, DC",
+    "link": null
+  },
+  {
+    "id": "iui-mixhai-xr-2027",
+    "date": "2027-02-08",
+    "endDate": "2027-02-11",
+    "title": "MixHAI-XR Workshop at ACM IUI",
+    "type": "keynote",
+    "location": "Helsinki, Finland",
+    "link": "https://mixhai.icar.cnr.it/"
+  },
+  {
+    "id": "nordics-identity-impact-day-2027",
+    "date": "2027-02-09",
+    "title": "KuppingerCole Nordics Identity Impact Day",
+    "type": "talk",
+    "location": "Gothenburg, Sweden",
+    "link": "https://www.kuppingercole.com/events/niid2027"
+  },
+  {
+    "id": "nicar-2027",
+    "date": "2027-03-12",
+    "title": "NICAR27",
+    "type": "talk",
+    "location": "Denver, CO",
+    "link": null
+  },
+  {
+    "id": "nyu-csmap-2027",
+    "date": "2027-03-15",
+    "title": "NYU CSMaP",
+    "type": "talk",
+    "location": "New York, NY",
+    "link": null
+  },
+  {
+    "id": "computers-in-libraries-2027",
+    "date": "2027-03-16",
+    "title": "Computers in Libraries",
+    "type": "talk",
+    "location": "Arlington, VA",
+    "link": "https://computersinlibraries.infotoday.com/"
+  },
+  {
+    "id": "bsidessf-2027",
+    "date": "2027-04-03",
+    "endDate": "2027-04-04",
+    "title": "BSidesSF",
+    "type": "talk",
+    "location": "San Francisco, CA",
+    "link": "https://bsidessf.org/"
+  },
+  {
+    "id": "acm-mm-impact-2027",
+    "date": "2027-11-08",
+    "endDate": "2027-11-12",
+    "title": "IMPACT Workshop at ACM Multimedia",
+    "type": "keynote",
+    "location": "Hong Kong",
+    "link": null
   }
 ]
