@@ -128,14 +128,5 @@
     "type": "talk",
     "location": "San Francisco, CA",
     "link": "https://bsidessf.org/"
-  },
-  {
-    "id": "acm-mm-impact-2027",
-    "date": "2027-11-08",
-    "endDate": "2027-11-12",
-    "title": "IMPACT at ACM MM",
-    "type": "keynote",
-    "location": "Hong Kong",
-    "link": null
   }
 ]
