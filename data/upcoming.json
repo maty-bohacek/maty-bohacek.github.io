@@ -66,7 +66,7 @@
   {
     "id": "wacv-signal-2027",
     "date": "2027-01-04",
-    "title": "SIGNAL Workshop at WACV",
+    "title": "SIGNAL at WACV",
     "type": "talk",
     "location": "Orlando, FL",
     "link": null
@@ -83,7 +83,7 @@
     "id": "iui-mixhai-xr-2027",
     "date": "2027-02-08",
     "endDate": "2027-02-11",
-    "title": "MixHAI-XR Workshop at ACM IUI",
+    "title": "MixHAI-XR at ACM IUI",
     "type": "keynote",
     "location": "Helsinki, Finland",
     "link": "https://mixhai.icar.cnr.it/"
@@ -133,7 +133,7 @@
     "id": "acm-mm-impact-2027",
     "date": "2027-11-08",
     "endDate": "2027-11-12",
-    "title": "IMPACT Workshop at ACM Multimedia",
+    "title": "IMPACT at ACM MM",
     "type": "keynote",
     "location": "Hong Kong",
     "link": null
