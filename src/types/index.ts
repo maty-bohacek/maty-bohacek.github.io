@@ -79,8 +79,9 @@ export interface BlogPost {
 export interface UpcomingEvent {
   id: string;
   date: string;
+  endDate?: string; // Last day, for multi-day events
   title: string;
-  type: 'talk' | 'conference' | 'workshop' | 'event' | 'panel' | 'poster';
+  type: 'talk' | 'keynote' | 'conference' | 'workshop' | 'event' | 'panel' | 'poster';
   location?: string;
   link?: string;
 }

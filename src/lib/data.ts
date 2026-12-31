@@ -79,10 +79,10 @@ export function getUpcomingEvents(): UpcomingEvent[] {
     if (fs.existsSync(eventsPath)) {
       const content = fs.readFileSync(eventsPath, 'utf-8');
       const events: UpcomingEvent[] = JSON.parse(content);
-      // Filter to only future events and sort by date
-      const now = new Date();
+      // Keep events through their last day and sort by date
+      const today = new Date().toISOString().slice(0, 10);
       return events
-        .filter((e) => new Date(e.date) >= now)
+        .filter((e) => (e.endDate || e.date) >= today)
         .sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime());
     }
   } catch (error) {
