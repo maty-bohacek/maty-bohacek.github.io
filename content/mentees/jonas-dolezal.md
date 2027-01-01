@@ -6,4 +6,4 @@ status: "active"
 order: 4
 ---
 
-Physics and AI, impact of AI on the internet [[ai-on-the-internet]].
+Physics and AI, impact of AI on the internet [[where-is-ai-text]][[ai-on-the-internet]].
