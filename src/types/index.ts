@@ -5,8 +5,9 @@ export interface Publication {
   venue: string;
   year: number;
   // When the paper appeared, as YYYY-MM-DD: the conference's start date (also for
-  // its workshops), the journal issue's date, or arXiv v1 for preprints. Orders
-  // papers within a year on the Research page.
+  // its workshops), the journal issue's date, or arXiv v1 for preprints. YYYY-MM
+  // while a conference's exact dates are unannounced. Orders papers within a
+  // year on the Research page.
   date?: string;
   abstract?: string;
   thumbnail?: string;
